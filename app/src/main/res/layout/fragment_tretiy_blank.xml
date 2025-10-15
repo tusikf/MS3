@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tretiydfrag"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".TretiyBlankFragment">
+
+    <TextView
+        android:id="@+id/bdtext"
+        android:layout_marginTop="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="53dp"
+        android:text="работа с БД" />
+    <Button
+        android:id="@+id/buttonadd"
+        android:layout_width="100dp"
+        android:layout_height="49dp"
+        android:layout_marginTop="350dp"
+        android:enabled="true"
+        android:text="ADD"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="59dp" />
+
+    <Button
+        android:id="@+id/buttonupdate"
+        android:layout_width="100dp"
+        android:layout_height="49dp"
+        android:layout_marginTop="350dp"
+        android:layout_marginStart="150dp"
+        android:enabled="true"
+        android:text="UPDATE"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="59dp" />
+
+    <Button
+        android:id="@+id/buttondelete"
+        android:layout_width="100dp"
+        android:layout_height="49dp"
+        android:layout_marginTop="350dp"
+        android:layout_marginStart="300dp"
+        android:enabled="true"
+        android:text="DELETE"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="59dp" />
+
+</FrameLayout>

@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "714414334339",
+    "project_id": "ms-registration-users",
+    "storage_bucket": "ms-registration-users.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714414334339:android:6af84f728c95a7d837d6b6",
+        "android_client_info": {
+          "package_name": "com.example.ms"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4Sl4MIPdfsrpSl9P1-0GRyTiqM3MezSM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714414334339:android:d61390eb07dc6e6537d6b6",
+        "android_client_info": {
+          "package_name": "com.example.ms2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4Sl4MIPdfsrpSl9P1-0GRyTiqM3MezSM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714414334339:android:f09580f96e0638f337d6b6",
+        "android_client_info": {
+          "package_name": "com.example.ms3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4Sl4MIPdfsrpSl9P1-0GRyTiqM3MezSM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

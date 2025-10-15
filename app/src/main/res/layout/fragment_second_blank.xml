@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/secondfrag"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SecondBlankFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="Успешная авторизация" />
+
+    <TextView
+        android:id="@+id/secondtext"
+        android:layout_marginTop="100dp"
+        android:layout_width="match_parent"
+        android:layout_height="53dp"
+        android:text="нет ничего" />
+    <Button
+        android:id="@+id/buttonload"
+        android:layout_width="307dp"
+        android:layout_height="49dp"
+        android:layout_marginTop="150dp"
+        android:enabled="true"
+        android:text="загрузить картинку"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="59dp" />
+
+    <Button
+        android:id="@+id/buttonnext"
+        android:layout_width="307dp"
+        android:layout_height="49dp"
+        android:layout_marginTop="350dp"
+        android:enabled="true"
+        android:text="next"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="59dp" />
+
+
+
+
+
+
+
+
+
+</FrameLayout>

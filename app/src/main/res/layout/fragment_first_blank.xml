@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/firstfrag"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FirstBlankFragment">
+    <ImageView
+        android:id="@+id/iconms"
+        android:src="@drawable/ms_icon2"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_marginTop="50dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+
+        />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textlayout"
+        android:layout_width="310dp"
+        android:layout_height="59dp"
+        android:layout_marginTop="50dp"
+        app:boxStrokeColor="#134DFD"
+        app:boxStrokeWidthFocused="10dp"
+        android:ems="10"
+        android:hint="Здесь напишите свой e-mail"
+        android:textColorHint="@color/purple_700"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iconms"
+        >
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/white"
+            app:boxStrokeColor="@color/purple_500"
+            android:ems="10"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textlayout2"
+        android:layout_width="310dp"
+        android:layout_height="59dp"
+        android:layout_marginTop="10dp"
+        android:textColorHint="@color/purple_700"
+        android:hint="Здесь напишите свой пароль"
+
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textlayout">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/password"
+            android:background="@android:color/white"
+            app:boxStrokeColor="@color/purple_500"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/buttonvhod"
+        android:layout_width="307dp"
+        android:layout_height="49dp"
+        android:layout_marginTop="30dp"
+        android:enabled="true"
+        android:text="Войти"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textlayout2"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="59dp" />
+
+    <TextView
+        android:id="@+id/result"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="68dp"
+        android:hint="   Запомнить Вас на этом устройстве?"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/buttonvhod"
+        />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
