@@ -13,7 +13,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        val userDao: UserDao = (application as App).db.userDao()
+        //val userDao: UserDao = (application as App).db.userDao()
 
 
         if (savedInstanceState == null) {

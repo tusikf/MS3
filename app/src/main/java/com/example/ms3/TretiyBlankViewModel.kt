@@ -10,7 +10,7 @@ import javax.inject.Inject
 
 
 //@HiltViewModel
-class TretiyBlankViewModel @Inject constructor(private val userDao: UserDao) : ViewModel() {
+class TretiyBlankViewModel (private val userDao: UserDao) : ViewModel() {
     // TODO: Implement the ViewModel
 
 

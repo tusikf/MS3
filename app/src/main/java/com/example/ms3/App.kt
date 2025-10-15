@@ -7,15 +7,15 @@ import dagger.hilt.android.HiltAndroidApp
 //@HiltAndroidApp
 class App: Application() {
 
-    lateinit var db: AppDatabase
+    lateinit var db1: AppDatabase
 
     override fun onCreate() {
         super.onCreate()
 
-        db = Room.databaseBuilder(
+        db1 = Room.databaseBuilder(
             applicationContext,
             AppDatabase::class.java,
-            "db"
+            "db1"
         ).fallbackToDestructiveMigration().build()
     }
 }

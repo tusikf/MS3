@@ -40,8 +40,10 @@ class TretiyBlankFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        //val app = requireActivity().application as App
-        //val userDao = app.db.userDao()
+        val app = requireActivity().application as App
+        val userDao = app.db1.userDao()
+
+        binding.bdtext.text = userDao.getAll().toString()
 
 
         binding.buttonadd.setOnClickListener {
